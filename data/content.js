@@ -1,4 +1,4 @@
-{
+const jsonData = {
   "semillero": {
     "nombre": "InnovaTech - Semillero de Tecnologías Emergentes",
     "lema": "Construyendo el futuro a través de la innovación y la ciencia",

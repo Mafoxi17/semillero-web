@@ -14,18 +14,12 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     // 3. Fetch Data and Populate DOM
     try {
-        const response = await fetch('./data/content.json');
-        if (!response.ok) throw new Error("Network response was not ok");
-        const data = await response.json();
-
-        populateData(data);
-        // Refresh icons and animations as we added elements dynamically
+        populateData(jsonData);
         lucide.createIcons();
         lightbox.reload();
         AOS.refresh();
-
     } catch (error) {
-        console.error("No se pudo cargar el archivo JSON:", error);
+        console.error("No se pudo cargar los datos:", error);
     }
 
     // 4. Handle Contact Form
@@ -55,15 +49,20 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
 
 function populateData(data) {
-    /* HERO */
-    document.getElementById('heroTitle').innerHTML = data.semillero.nombre + '<br><span class="text-primary text-5xl md:text-6xl max-w-full truncate block mt-2">' + data.semillero.lema + '</span>';
-    document.getElementById('heroSubtitle').textContent = data.semillero.resumen;
-    document.getElementById('footerText').textContent = '© ' + new Date().getFullYear() + ' ' + data.semillero.nombre + '. Todos los derechos reservados.';
-
-    /* ABOUT */
-    document.getElementById('aboutHistory').textContent = data.sobre_nosotros.historia;
-    document.getElementById('aboutMission').textContent = data.sobre_nosotros.mision;
-    document.getElementById('aboutVision').textContent = data.sobre_nosotros.vision;
+    const safeSetInnerHTML = (id, content) => {
+        const el = document.getElementById(id);
+        if (el) {
+            el.innerHTML = content;
+        } else {
+            console.warn(`Cuidado: El elemento con ID '${id}' no se encontró en el HTML.`);
+        }
+    };
+    safeSetInnerHTML('heroTitle', data.semillero.nombre); 
+    safeSetInnerHTML('heroSubtitle', data.semillero.lema);
+    safeSetInnerHTML('aboutHistory', data.sobre_nosotros.historia);
+    safeSetInnerHTML('aboutMission', data.sobre_nosotros.mision);
+    safeSetInnerHTML('aboutVision', data.sobre_nosotros.vision);
+    safeSetInnerHTML('footerText', `© ${new Date().getFullYear()} ${data.semillero.nombre}`);
 
     const linesContainer = document.getElementById('aboutLinesList');
     data.sobre_nosotros.lineas.forEach(linea => {
