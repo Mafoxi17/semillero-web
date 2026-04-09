@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InnovaTech Semillero</title>
+    <meta name="description" content="Semillero de Investigación en Tecnologías Emergentes InnovaTech">
+
+    <!-- Animate Config & Libraries -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Config -->
+    <script src="./js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="./css/styles.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="antialiased min-h-screen bg-background text-foreground flex flex-col">
+
+    <!-- Navigation -->
+    <nav
+        class="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+        <div class="container flex h-16 items-center justify-between">
+            <div class="flex items-center gap-2 font-bold text-xl tracking-tight" id="navBrand">
+                <i data-lucide="microscope" class="w-6 h-6 text-primary"></i>
+                <span>InnovaTech</span>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex gap-6 text-sm font-medium items-center">
+                <a href="#inicio" class="transition-colors hover:text-primary">Inicio</a>
+                <a href="#sobre-nosotros" class="transition-colors hover:text-primary">Nosotros</a>
+                <a href="#eventos" class="transition-colors hover:text-primary">Eventos</a>
+                <a href="#equipo" class="transition-colors hover:text-primary">Equipo</a>
+                <a href="#resultados" class="transition-colors hover:text-primary">Investigación</a>
+                <a href="#noticias" class="transition-colors hover:text-primary">Noticias</a>
+                <a href="#galeria" class="transition-colors hover:text-primary">Galería</a>
+                <a href="#contacto" class="transition-colors hover:text-primary">Contáctanos</a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="lg:hidden p-2" id="mobileMenuBtn" aria-label="Toggle Menu">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden border-t p-4 flex-col gap-4 text-sm font-medium bg-background shadow-lg">
+            <a href="#inicio" class="block">Inicio</a>
+            <a href="#sobre-nosotros" class="block">Nosotros</a>
+            <a href="#eventos" class="block">Eventos</a>
+            <a href="#equipo" class="block">Equipo</a>
+            <a href="#resultados" class="block">Investigación</a>
+            <a href="#noticias" class="block">Noticias</a>
+            <a href="#contacto" class="btn w-full">Contáctanos</a>
+        </div>
+    </nav>
+
+    <main class="flex-1">
+        <!-- Hero Section -->
+        <section id="inicio" class="relative overflow-hidden">
+            <div class="swiper heroSwiper">
+                <div class="swiper-wrapper">
+
+                    <div class="swiper-slide">
+                        <div class="slide-overlay"></div>
+                        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80"
+                            alt="Tecnología 1">
+                        <div class="container absolute inset-0 z-20 flex items-center">
+                            <div class="max-w-[800px] flex flex-col gap-4" data-aos="fade-up">
+                                <div
+                                    class="inline-flex items-center rounded-lg bg-primary/10 px-3 py-1 text-sm font-medium w-max text-primary">
+                                    <span class="flex h-2 w-2 rounded-full bg-primary mr-2"></span>
+                                    Innovación Constante
+                                </div>
+                                <h1 class="text-4xl font-extrabold tracking-tight lg:text-6xl text-slate-900">Explora
+                                    Tecnologías Emergentes</h1>
+                                <p class="text-xl text-slate-700/80 max-w-[600px] font-medium">Liderando la
+                                    investigación universitaria en el desarrollo de software y hardware avanzado.</p>
+                                <div class="flex flex-col sm:flex-row gap-3 pt-4">
+                                    <a href="#sobre-nosotros" class="btn h-11 px-8 text-base">Conoce más</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="slide-overlay"></div>
+                        <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&q=80"
+                            alt="Tecnología 2">
+                        <div class="container absolute inset-0 z-20 flex items-center">
+                            <div class="max-w-[800px] flex flex-col gap-4">
+                                <h1 class="text-4xl font-extrabold tracking-tight lg:text-6xl text-slate-900">Proyectos
+                                    de Impacto Real</h1>
+                                <p class="text-xl text-slate-700/80 max-w-[600px] font-medium">Transformamos ideas en
+                                    soluciones tangibles para los retos de la industria actual.</p>
+                                <div class="flex flex-col sm:flex-row gap-3 pt-4">
+                                    <a href="#resultados" class="btn h-11 px-8 text-base">Ver Resultados</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="slide-overlay"></div>
+                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80"
+                            alt="Tecnología 3">
+                        <div class="container absolute inset-0 z-20 flex items-center">
+                            <div class="max-w-[800px] flex flex-col gap-4">
+                                <h1 class="text-4xl font-extrabold tracking-tight lg:text-6xl text-slate-900">Únete a
+                                    InnovaTech</h1>
+                                <p class="text-xl text-slate-700/80 max-w-[600px] font-medium">Buscamos mentes
+                                    brillantes apasionadas por la ciencia y la tecnología.</p>
+                                <div class="flex flex-col sm:flex-row gap-3 pt-4">
+                                    <a href="#contacto"
+                                        class="btn btn-outline h-11 px-8 text-base bg-white/50 backdrop-blur">Postularse
+                                        ahora</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-prev !text-primary hidden md:flex"></div>
+                <div class="swiper-button-next !text-primary hidden md:flex"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="sobre-nosotros" class="py-20 bg-muted/30">
+            <div class="container">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-3xl font-bold tracking-tight">Sobre el Semillero</h2>
+                    <p class="text-muted-foreground mt-4 max-w-2xl mx-auto">Conoce nuestra historia, misión y líneas de
+                        acción.</p>
+                </div>
+
+                <div class="mx-auto grid max-w-5xl gap-8 lg:grid-cols-2" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex flex-col justify-center space-y-4">
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold flex items-center gap-2">
+                                <i data-lucide="history" class="w-5 h-5 text-primary"></i> Historia
+                            </h3>
+                            <p class="text-muted-foreground" id="aboutHistory"></p>
+                        </div>
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold flex items-center gap-2">
+                                <i data-lucide="target" class="w-5 h-5 text-primary"></i> Misión & Visión
+                            </h3>
+                            <p class="text-muted-foreground"><strong class="text-foreground">Misión:</strong> <span
+                                    id="aboutMission"></span></p>
+                            <p class="text-muted-foreground"><strong class="text-foreground">Visión:</strong> <span
+                                    id="aboutVision"></span></p>
+                        </div>
+                    </div>
+
+                    <div class="card p-6" id="aboutLinesContainer">
+                        <h3 class="text-xl font-bold mb-4 border-b pb-2">Líneas de Investigación</h3>
+                        <div class="space-y-4" id="aboutLinesList">
+                            <!-- Dynamic Lines -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Objectives -->
+                <div class="mt-16" data-aos="fade-up">
+                    <h3 class="text-2xl font-bold mb-6 text-center">Nuestros Objetivos</h3>
+                    <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-4" id="aboutObjectivesContainer">
+                        <!-- Dynamic Objectives -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Events Section -->
+        <section id="eventos" class="py-20">
+            <div class="container">
+                <div class="flex flex-col md:flex-row justify-between items-center mb-12" data-aos="fade-right">
+                    <div>
+                        <h2 class="text-3xl font-bold tracking-tight">Próximos Eventos</h2>
+                        <p class="text-muted-foreground mt-2">No te pierdas nuestros talleres, congresos y reuniones.
+                        </p>
+                    </div>
+                </div>
+
+                <h3 class="text-xl font-semibold mb-4 border-b pb-2">Eventos Próximos</h3>
+                <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3 mb-10" id="eventsContainer" data-aos="fade-up"
+                    data-aos-delay="100">
+                    <!-- Dynamic Events -->
+                </div>
+
+                <h3 class="text-xl font-semibold mb-4 border-b pb-2" data-aos="fade-up">Eventos Pasados</h3>
+                <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3 opacity-80" id="pastEventsContainer"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <!-- Dynamic Past Events -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Teams Section -->
+        <section id="equipo" class="py-20 bg-muted/20 border-y">
+            <div class="container text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold tracking-tight">Equipos de Trabajo</h2>
+                <p class="text-muted-foreground mt-4 max-w-2xl mx-auto">Estudiantes e investigadores organizados por
+                    áreas de conocimiento.</p>
+            </div>
+
+            <div class="container space-y-16" id="teamsContainer">
+                <!-- Dynamic Teams -->
+            </div>
+        </section>
+
+        <!-- Research Results -->
+        <section id="resultados" class="py-20">
+            <div class="container text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold tracking-tight">Resultados de Investigación</h2>
+                <p class="text-muted-foreground mt-4 max-w-2xl mx-auto">Proyectos desarrollados y su impacto en la
+                    comunidad.</p>
+            </div>
+
+            <div class="container grid gap-8 md:grid-cols-2" id="researchContainer" data-aos="fade-up"
+                data-aos-delay="100">
+                <!-- Dynamic Research -->
+            </div>
+        </section>
+
+        <!-- Academic Products -->
+        <section id="productos" class="py-20 bg-primary text-primary-foreground">
+            <div class="container">
+                <div class="text-center mb-12" data-aos="fade-up">
+                    <h2 class="text-3xl font-bold tracking-tight">Productos Académicos</h2>
+                    <p class="text-primary-foreground/70 mt-4 max-w-2xl mx-auto">Libros, artículos y ponencias derivadas
+                        de nuestras investigaciones.</p>
+                </div>
+
+                <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3" id="productsContainer" data-aos="fade-up"
+                    data-aos-delay="100">
+                    <!-- Dynamic Products -->
+                </div>
+            </div>
+        </section>
+
+        <!-- News Section -->
+        <section id="noticias" class="py-20 bg-muted/20 border-y">
+            <div class="container">
+                <div class="text-center mb-12" data-aos="fade-up">
+                    <h2 class="text-3xl font-bold tracking-tight">Noticias y Actualidad</h2>
+                    <p class="text-muted-foreground mt-4 max-w-2xl mx-auto">Mantente al tanto de nuestros últimos logros
+                        y novedades.</p>
+                </div>
+
+                <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3" id="newsContainer" data-aos="fade-up"
+                    data-aos-delay="100">
+                    <!-- Dynamic News -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonios" class="py-20">
+            <div class="container text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl font-bold tracking-tight">Testimonios</h2>
+                <p class="text-muted-foreground mt-4 max-w-2xl mx-auto">Lo que dicen sobre nuestra comunidad y trabajo.
+                </p>
+            </div>
+
+            <div class="container grid gap-6 md:grid-cols-2 max-w-4xl" id="testimonialsContainer" data-aos="zoom-in">
+                <!-- Dynamic Testimonials -->
+            </div>
+        </section>
+
+        <!-- Calls Section -->
+        <section id="convocatorias" class="py-20 bg-primary/5 border-y">
+            <div class="container">
+                <div class="text-center mb-12" data-aos="fade-up">
+                    <h2 class="text-3xl font-bold tracking-tight text-primary">Convocatorias Abiertas</h2>
+                    <p class="text-muted-foreground mt-4 max-w-2xl mx-auto">¿Quieres formar parte de nuestro equipo?
+                        Revisa nuestras vacantes vigentes.</p>
+                </div>
+
+                <div class="grid gap-4 max-w-3xl mx-auto" id="callsContainer" data-aos="fade-up">
+                    <!-- Dynamic Calls -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section id="galeria" class="py-20">
+            <div class="container text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl font-bold tracking-tight">Galería</h2>
+                <p class="text-muted-foreground mt-4 max-w-2xl mx-auto">Momentos de nuestro trabajo en laboratorio y
+                    campo.</p>
+            </div>
+
+            <div class="container gallery-grid grid grid-cols-2 lg:grid-cols-4 gap-4" id="galleryContainer"
+                data-aos="zoom-in">
+                <!-- Dynamic Gallery -->
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section id="contacto" class="py-20 bg-muted/30">
+            <div class="container">
+                <div class="mx-auto max-w-5xl rounded-2xl border bg-card text-card-foreground shadow-sm overflow-hidden"
+                    data-aos="fade-up">
+                    <div class="grid md:grid-cols-2">
+                        <!-- Contact Info -->
+                        <div class="bg-primary p-10 text-primary-foreground flex flex-col justify-between">
+                            <div>
+                                <h3 class="text-2xl font-bold mb-2">Contáctanos</h3>
+                                <p class="text-primary-foreground/80 mb-8">¿Interesado en unirte o colaborar con
+                                    nosotros? Llena el formulario y te responderemos pronto.</p>
+
+                                <div class="space-y-6" id="contactInfoContainer">
+                                    <!-- Dynamic Contact Info -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Form -->
+                        <div class="p-10">
+                            <form id="contactForm" class="space-y-4">
+                                <div class="space-y-2">
+                                    <label for="name"
+                                        class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70">Nombre
+                                        completo</label>
+                                    <input id="name"
+                                        class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+                                        placeholder="Tu nombre" required>
+                                </div>
+                                <div class="space-y-2">
+                                    <label for="email"
+                                        class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70">Correo
+                                        electrónico</label>
+                                    <input type="email" id="email"
+                                        class="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+                                        placeholder="ejemplo@universidad.edu.co" required>
+                                </div>
+                                <div class="space-y-2">
+                                    <label for="message"
+                                        class="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70">Mensaje</label>
+                                    <textarea id="message"
+                                        class="flex min-h-[120px] w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+                                        placeholder="¿En qué te podemos ayudar?" required></textarea>
+                                </div>
+                                <button type="submit" class="btn w-full">Enviar Mensaje</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t bg-background py-8">
+        <div class="container flex flex-col items-center justify-between gap-4 md:flex-row">
+            <div class="flex gap-2 items-center text-sm text-muted-foreground">
+                <i data-lucide="microscope" class="w-5 h-5"></i>
+                <p id="footerText"></p>
+            </div>
+            <div class="flex gap-4" id="footerSocials">
+                <!-- Dynamic Socials -->
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
